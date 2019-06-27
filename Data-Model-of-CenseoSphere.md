@@ -74,7 +74,7 @@ Registration Service:
 
 
 
-Product Services:
+1.Product Services:
 	{
 		productName:String								
 		image:byte[]
@@ -86,7 +86,7 @@ Product Services:
 	}	
 
 
-Review Services:
+1.Review Services:
          {
 		productName:String
 		image:byte[]
