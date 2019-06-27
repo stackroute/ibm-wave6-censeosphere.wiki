@@ -40,7 +40,7 @@ Registration Service:
 							title:String
 							reviewDescription:String
 							productQuality:int
-							valueForMOney:int
+							valueForMoney:int
 							userFriendly:int
 							}
 						   ]
