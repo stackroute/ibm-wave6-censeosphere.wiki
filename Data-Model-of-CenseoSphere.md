@@ -1,17 +1,5 @@
-authentication-service:
+user-authentication-service:
 
-1.Reviewer Login:
-        
-         reviewer:
-             {
-		emailId:String
-		password:String
-		role:String
-	     }
-
-2.ProductOwner Login:
-
-	productOwner:
              {
 		emailId:String
 		password:String
@@ -19,10 +7,8 @@ authentication-service:
 	     }
 
 
-Registration Service:
 
-
-1.Reviewer Registration:
+reviewer-profile-service:
 
 	   reviewer:
 		{
@@ -33,21 +19,33 @@ Registration Service:
 			confirmPassword:String
 			img:byte[]
 
-	                   reviewer profile service: [
-							{
-							productName:String
-							image:byte[]
-							title:String
-							reviewDescription:String
-							productQuality:int
-							valueForMoney:int
-							userFriendly:int
-							}
-						   ]
+	                   reviewsGiven: [
+						{
+						    productName:String
+						    image:byte[]  
+                                                    rating:float
+						    price:BigDecimal
+						    title:String
+						    reviewDescription:String
+						},
+
+
+						{
+						    productName:String
+						    image:byte[]
+ 						    rating:float
+						    price:BigDecimal
+						    title:String
+						    reviewDescription:String
+						}
+
+				         ]
 		}
 
 
-2.Product Owner 
+
+
+productowner-profile-service:
 
 	productOwner:
 		{
@@ -58,46 +56,61 @@ Registration Service:
 			confirmPassword:String
 			img:byte[]
 
-	                   productOwner profile service: [
-								{
-								productName:String
-								image:byte[]
-								model:String
-								category:String
-								subCategory:String
-								price:BigDecimal
-								description:String
-								}
-						         ]
+	                   productsUploaded [
+						   {
+							productName:String
+							category:String
+							subCategory:String
+							image:byte[]
+							model:String
+							price:BigDecimal
+							description:String
+						   },
+
+
+						   {
+							productName:String
+							category:String
+							subCategory:String
+							image:byte[]
+							model:String
+							price:BigDecimal
+							description:String
+						   }
+
+
+			                   ]
 		}
 
 
 
 
-Product Services:
+product-services:
+
 	{
-		productName:String								
-		image:byte[]
-		model:String
-		category:String
-		subCategory:String
-		price:bigdecimal
-		description:String							          															
-	}	
+             productName:String
+	     category:String
+	     subCategory:String
+             image:byte[]
+	     model:String
+	     price:BigDecimal
+	     description:String
+        }
+	
 
 
-Review Services:
+review-services:
+
          {
-		productName:String
-		image:byte[]
-		title:String
-		reviewDescription:String
-		productQuality:int
-		valueForMOney:int
-		userFriendly:int
-	}						
+	      productName:String
+	      image:byte[]
+   	      rating:float
+	      price:BigDecimal
+	      title:String
+	      reviewDescription:String
+	 }
+						
 									
-
 
 
 Recommendation Service:
@@ -110,6 +123,3 @@ NLP Service:
 
 
 
-
-
-    
