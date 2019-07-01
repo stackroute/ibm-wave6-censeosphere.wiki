@@ -26,6 +26,7 @@ reviewer-profile-service:
 						    review_title:String
 						    Description:String
                                                     updated_on:Timestamp
+                                                    
 
 						},
 
@@ -38,6 +39,7 @@ reviewer-profile-service:
 						    review_title:String
 						    Description:String
                                                     updated_on:Timestamp
+
 						}
 
 				         ]
@@ -64,6 +66,7 @@ productowner-profile-service:
                                                         specification:String
 							description:String
                                                         added_on:Timestamp  
+
 						   },
 
 
@@ -86,7 +89,7 @@ productowner-profile-service:
 
 
 
-Addproduct-services:
+productAddition-services:
 
 	{
              productName:String
