@@ -34,17 +34,16 @@ reviewer-profile-service:
 						   {
 							category:String
 							subCategory:String
-                                                        productName:String
-                                                        productFamily:String
+							productName:String
+							productFamily:String
 							image:byte[]
 							price:BigDecimal
-                                                        specification:String
+							specification:String
 							description:String
-                                                        uploaded_on:Timestamp
-                                                        review_title:String
-                                                        review_description:String
+							uploaded_on:Timestamp
+							review_title:String
+							review_description:String
 						   }
-
 				         ]
 		}
 
@@ -62,13 +61,13 @@ productowner-profile-service:
 						   {
 							category:String
 							subCategory:String
-                                                        productName:String
-                                                        productFamily:String
+							productName:String
+							productFamily:String
 							image:byte[]
 							price:BigDecimal
-                                                        specification:String
+							specification:String
 							description:String
-                                                        uploaded_on:Timestamp  
+							uploaded_on:Timestamp  
 
 						   },
 
@@ -76,13 +75,13 @@ productowner-profile-service:
 						   {
 							category:String
 							subCategory:String
-                                                        productName:String
-                                                        productFamily:String
+							productName:String
+							productFamily:String
 							image:byte[]
 							price:BigDecimal
-                                                        specification:String
+							specification:String
 							description:String
-                                                        added_on:Timestamp
+							uploaded_on:Timestamp
 						   }
 
 
