@@ -122,6 +122,8 @@ Recommendation Service:
 
          {
               productName:String
+              productFamily:String
+              subCategory:String  
               image:byte[]
 	      price:BigDecimal
               rating:String
