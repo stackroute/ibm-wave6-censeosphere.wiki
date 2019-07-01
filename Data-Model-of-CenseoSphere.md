@@ -95,7 +95,7 @@ productowner-profile-service:
 
 productAddition-services:
 
-	{
+        {
 		category:String
 		subCategory:String
 		productName:String
@@ -113,13 +113,13 @@ productAddition-services:
 review-services:
 
          {
-	      productName:String
-	      image:byte[]
-   	      rating:float
-	      price:BigDecimal
-	      title:String
-	      reviewDescription:String
-	      updated_on:Timestamp
+	         productName:String
+	         image:byte[]
+	         rating:float
+	         price:BigDecimal
+	         title:String
+	         reviewDescription:String
+	         updated_on:Timestamp
          }
 	 
 						
