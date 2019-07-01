@@ -37,7 +37,6 @@ reviewer-profile-service:
                         review_title:"Bad Mobile"
                         Description:"very nice camera,but processor is slow"
                         updated_on:2019-07-01 21:22:05
-
                     }
 
                      ]
@@ -84,29 +83,30 @@ productOwner:
 
 Addproduct-services:
 
-  {
-        category:"Electronic devices"
-        subCategory:"Mobiles"
-        productName:"Redmi Note6"
-        productFamily:"Redmi"
-        image:byte[]
-        price:25000
-        specification:"Camera 15MP back and 5MP front camera"
-        description:"processor is of snapdragon and RAM of 6GB and 128GB ROM"
-        added_on:2018-10-11 12:18:10
-   }
+                       {
+                          category:"Electronic devices"
+                          subCategory:"Mobiles"
+                          productName:"Redmi Note6"
+                          productFamily:"Redmi"
+                          image:byte[]
+                          price:25000
+                          specification:"RAM of 6GB and 128GB ROM"
+                          description:"processor is of qualcomm"
+                          added_on:2018-10-11 12:18:10
+                       }
 
 review-services:
 
-    {
-     productName:"Redmi Note6"
-     image:byte[]
-     rating:2.5
-     price:BigDecimal
-     title:"Bad Mobile"
-     reviewDescription:"Nice camera and mobile is very slow"
-     updated_on:2019-07-01 10:22:00
-}
+                   {
+                        productName:"Redmi Note6"
+                        review_image:byte[]
+                        rating:2.5
+                        price:25000
+                        review_title:"Bad Mobile"
+                        Description:"very nice camera,but processor is slow"
+                        updated_on:2019-07-01 21:22:05
+                    }
+
 
 Recommendation Service:
 
