@@ -109,15 +109,16 @@ review-services:
 
 
 Recommendation Service:
+ 
+         {
+            productFamily:"Redmi"
+            subCategory:"Mobiles"
+            productName:Redmi Note6
+            image:byte[]
+            price:25,000
+            rating:2.5
+         }
 
-    {
-         productFamily:"Redmi"
-         subCategory:"Mobiles"
-         productName:Redmi Note6
-         image:byte[]
-         price:25,000
-         rating:2.5
-}
 
 
 NLP Service:
