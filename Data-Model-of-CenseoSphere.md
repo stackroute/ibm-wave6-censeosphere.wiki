@@ -121,23 +121,19 @@ review-services:
 Recommendation Service:
 
          {
-             
               productName:String
               image:byte[]
 	      price:BigDecimal
               rating:String
-            
-             
- 
          }
 
 
 
 NLP Service:
 
-  {
-    rating:float
-  }
+     {
+         rating:float
+     }
 
 
 
