@@ -8,6 +8,7 @@ authentication-service:
 
 reviewer-profile-service:
 
+
   reviewer:
 
     {
@@ -44,6 +45,7 @@ reviewer-profile-service:
 
 productowner-profile-service:
 
+
 productOwner:
 
     {
@@ -75,10 +77,11 @@ productOwner:
                           description:"processor is of qualcomm"
                           added_on:2018-10-11 12:18:10
                        }
-
-
-                           ]
+                                           ]
     }
+
+
+
 Addproduct-services:
 
   {
