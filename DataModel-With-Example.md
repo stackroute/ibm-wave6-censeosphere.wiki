@@ -9,6 +9,7 @@ authentication-service:
 reviewer-profile-service:
 
   reviewer:
+
     {
         name:"Venky"
         reviewer_image:byte[]
@@ -44,6 +45,7 @@ reviewer-profile-service:
 productowner-profile-service:
 
 productOwner:
+
     {
          name:"ramesh"
          productowner_img:byte[]
@@ -90,6 +92,7 @@ Addproduct-services:
         description:"processor is of snapdragon and RAM of 6GB and 128GB ROM"
         added_on:2018-10-11 12:18:10
    }
+
 review-services:
 
     {
@@ -101,15 +104,18 @@ review-services:
      reviewDescription:"Nice camera and mobile is very slow"
      updated_on:2019-07-01 10:22:00
 }
+
 Recommendation Service:
 
     {
-         productName:Redmi Note6
          productFamily:"Redmi"
+         subCategory:"Mobiles"
+         productName:Redmi Note6
          image:byte[]
          price:25,000
          rating:2.5
     }
+
 NLP Service:
 
 {
