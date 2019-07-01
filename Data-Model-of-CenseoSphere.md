@@ -1,9 +1,10 @@
-user-authentication-service:
+authentication-service:
 
              {
 		emailId:String
 		password:String
-		role:String
+                role:String
+		
 	     }
 
 
@@ -13,11 +14,8 @@ reviewer-profile-service:
 	   reviewer:
 		{
 			name:String
-			emailId:String
-			role:String
-			password:String
-			confirmPassword:String
-			img:byte[]
+                        role:String;
+			reviewerimage:byte[]
 
 	                   reviewsGiven: [
 						{
