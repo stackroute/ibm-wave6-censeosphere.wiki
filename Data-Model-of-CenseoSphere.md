@@ -63,6 +63,7 @@ productowner-profile-service:
 							price:BigDecimal
                                                         specification:String
 							description:String
+                                                        added_on:Timestamp  
 						   },
 
 
@@ -75,6 +76,7 @@ productowner-profile-service:
 							price:BigDecimal
                                                         specification:String
 							description:String
+                                                        added_on:Timestamp
 						   }
 
 
@@ -95,6 +97,7 @@ Addproduct-services:
 	     price:BigDecimal
              specifications:String
 	     description:String
+             added_on:Timestamp
       
         }
 	
