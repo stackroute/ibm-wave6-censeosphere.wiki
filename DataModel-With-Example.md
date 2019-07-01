@@ -117,10 +117,11 @@ Recommendation Service:
          image:byte[]
          price:25,000
          rating:2.5
-    }
+}
+
 
 NLP Service:
 
-{
-    rating:2.5
-}
+    {
+      rating:2.5
+    }
