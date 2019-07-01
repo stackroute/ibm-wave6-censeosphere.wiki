@@ -9,8 +9,7 @@ authentication-service:
 reviewer-profile-service:
 
 
-  reviewer:
-
+ reviewer:
     {
         name:"Venky"
         reviewer_image:byte[]
