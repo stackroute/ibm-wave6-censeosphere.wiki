@@ -1,11 +1,10 @@
 authentication-service:
 
-             {
-		emailId:String
-		password:String
-                role:String
-		
-	     }
+           {
+               emailId:String
+               password:"String"
+               role:"String"
+           }
 
 
 
