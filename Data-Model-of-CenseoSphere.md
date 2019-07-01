@@ -14,27 +14,27 @@ reviewer-profile-service:
 	   reviewer:
 		{
 			name:String
-                        role:String;
-			reviewerimage:byte[]
+                        reviewer_image:byte[]
 
 	                   reviewsGiven: [
 						{
 						    productName:String
-						    image:byte[]  
+						    review_image:byte[]  
                                                     rating:float
 						    price:BigDecimal
-						    title:String
-						    reviewDescription:String
+						    review_title:String
+						    Description:String
+
 						},
 
 
 						{
 						    productName:String
-						    image:byte[]
- 						    rating:float
+						    review_image:byte[]  
+                                                    rating:float
 						    price:BigDecimal
-						    title:String
-						    reviewDescription:String
+						    review_title:String
+						    Description:String
 						}
 
 				         ]
@@ -48,31 +48,29 @@ productowner-profile-service:
 	productOwner:
 		{
 			name:String
-			emailId:String
-			role:String
-			password:String
-			confirmPassword:String
-			img:byte[]
+		        productowner_img:byte[]
 
 	                   productsUploaded [
 						   {
-							productName:String
 							category:String
 							subCategory:String
+                                                        productName:String
+                                                        productFamily:String
 							image:byte[]
-							model:String
 							price:BigDecimal
+                                                        specification:String
 							description:String
 						   },
 
 
 						   {
-							productName:String
 							category:String
 							subCategory:String
+                                                        productName:String
+                                                        productFamily:String
 							image:byte[]
-							model:String
 							price:BigDecimal
+                                                        specification:String
 							description:String
 						   }
 
@@ -83,16 +81,18 @@ productowner-profile-service:
 
 
 
-product-services:
+Addproduct-services:
 
 	{
              productName:String
 	     category:String
 	     subCategory:String
              image:byte[]
-	     model:String
+	     productFamily:String
 	     price:BigDecimal
+             specifications:String
 	     description:String
+      
         }
 	
 
@@ -112,12 +112,23 @@ review-services:
 
 
 Recommendation Service:
-
+{
+             
+              productName:String
+              image:byte[]
+	      price:BigDecimal
+              rating:String
+            
+             
+ 
+}
 
 
 
 NLP Service:
-
+  {
+    rating:float
+  }
 
 
 
