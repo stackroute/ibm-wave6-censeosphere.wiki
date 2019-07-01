@@ -29,7 +29,7 @@ reviewer-profile-service:
 							uploaded_on:Timestamp
 							review_title:String
 							review_description:String
-                                                        reviewed_on:Timestamp
+							reviewed_on:Timestamp
 						   },
 
 						   {
@@ -44,7 +44,7 @@ reviewer-profile-service:
 							uploaded_on:Timestamp
 							review_title:String
 							review_description:String
-                                                        reviewed_on:Timestamp
+							reviewed_on:Timestamp
 						   }
 				         ]
 		}
