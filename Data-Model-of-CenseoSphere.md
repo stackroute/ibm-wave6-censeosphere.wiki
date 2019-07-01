@@ -119,7 +119,8 @@ review-services:
 
 
 Recommendation Service:
-{
+
+         {
              
               productName:String
               image:byte[]
@@ -128,11 +129,12 @@ Recommendation Service:
             
              
  
-}
+         }
 
 
 
 NLP Service:
+
   {
     rating:float
   }
