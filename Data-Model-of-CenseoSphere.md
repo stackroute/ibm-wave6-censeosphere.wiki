@@ -2,8 +2,8 @@ authentication-service:
 
            {
                emailId:String
-               password:"String"
-               role:"String"
+               password:String
+               role:String
            }
 
 
@@ -12,34 +12,38 @@ reviewer-profile-service:
 
 	   reviewer:
 		{
-			name:String
-                        reviewer_image:byte[]
-                        credit_points:int
-
+                      name:String
+                      reviewer_image:byte[]
+                      credit_points:int
+		
 	                   reviewsGiven: [
-						{
-						    productName:String
-						    review_image:byte[]  
-                                                    rating:float
-						    price:BigDecimal
-						    review_title:String
-						    Description:String
-                                                    updated_on:Timestamp
-                                                    
+						   {
+							category:String
+							subCategory:String
+                                                        productName:String
+                                                        productFamily:String
+							image:byte[]
+							price:BigDecimal
+                                                        specification:String
+							description:String
+                                                        uploaded_on:Timestamp
+                                                        review_title:String
+                                                        review_description:String
+						   },
 
-						},
-
-
-						{
-						    productName:String
-						    review_image:byte[]  
-                                                    rating:float
-						    price:BigDecimal
-						    review_title:String
-						    Description:String
-                                                    updated_on:Timestamp
-
-						}
+						   {
+							category:String
+							subCategory:String
+                                                        productName:String
+                                                        productFamily:String
+							image:byte[]
+							price:BigDecimal
+                                                        specification:String
+							description:String
+                                                        uploaded_on:Timestamp
+                                                        review_title:String
+                                                        review_description:String
+						   }
 
 				         ]
 		}
@@ -64,7 +68,7 @@ productowner-profile-service:
 							price:BigDecimal
                                                         specification:String
 							description:String
-                                                        added_on:Timestamp  
+                                                        uploaded_on:Timestamp  
 
 						   },
 
