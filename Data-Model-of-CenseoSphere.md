@@ -121,9 +121,9 @@ review-services:
 Recommendation Service:
 
          {
-              productName:String
               productFamily:String
               subCategory:String  
+              productName:String
               image:byte[]
 	      price:BigDecimal
               rating:String
