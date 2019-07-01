@@ -119,8 +119,9 @@ review-services:
 	      price:BigDecimal
 	      title:String
 	      reviewDescription:String
-              updated_on:Timestamp
-	 }
+	      updated_on:Timestamp
+         }
+	 
 						
 									
 
@@ -132,7 +133,7 @@ Recommendation Service:
               subCategory:String  
               productName:String
               image:byte[]
-	      price:BigDecimal
+              price:BigDecimal
               rating:String
          }
 
