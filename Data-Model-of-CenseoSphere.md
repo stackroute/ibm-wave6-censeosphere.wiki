@@ -15,6 +15,7 @@ reviewer-profile-service:
 		{
 			name:String
                         reviewer_image:byte[]
+                        credit_points:int
 
 	                   reviewsGiven: [
 						{
@@ -24,6 +25,7 @@ reviewer-profile-service:
 						    price:BigDecimal
 						    review_title:String
 						    Description:String
+                                                    updated_on:Timestamp
 
 						},
 
@@ -35,6 +37,7 @@ reviewer-profile-service:
 						    price:BigDecimal
 						    review_title:String
 						    Description:String
+                                                    updated_on:Timestamp
 						}
 
 				         ]
@@ -106,6 +109,7 @@ review-services:
 	      price:BigDecimal
 	      title:String
 	      reviewDescription:String
+              updated_on:Timestamp
 	 }
 						
 									
