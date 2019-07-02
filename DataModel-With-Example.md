@@ -122,8 +122,8 @@ review-services:
 	         productName:"Redmi Note6"
 	         image:byte[]
 	         price:31000
-	         title:"Good product"
-	         reviewDescription:"I bought for my friend,camera is too good"
+	         review_title:"Good product"
+	         review_Description:"I bought for my friend,camera is too good"
 	         reviewed_on:2019-06-10 12:56:10
          }
 
