@@ -145,6 +145,7 @@ Recommendation Service:
 NLP Service:
 
      {
+         productName:"Redmi Note6"
          rating:float
      }
 
