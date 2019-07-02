@@ -24,6 +24,7 @@ reviewer-profile-service:
 							productFamily:String
 							image:byte[]
 							price:BigDecimal
+							rating:float
 							specification:String
 							description:String
 							uploaded_on:Timestamp
@@ -39,6 +40,7 @@ reviewer-profile-service:
 							productFamily:String
 							image:byte[]
 							price:BigDecimal
+							rating:float
 							specification:String
 							description:String
 							uploaded_on:Timestamp
@@ -67,6 +69,7 @@ productowner-profile-service:
 							productFamily:String
 							image:byte[]
 							price:BigDecimal
+							rating:float
 							specification:String
 							description:String
 							uploaded_on:Timestamp  
@@ -81,6 +84,7 @@ productowner-profile-service:
 							productFamily:String
 							image:byte[]
 							price:BigDecimal
+							rating:float
 							specification:String
 							description:String
 							uploaded_on:Timestamp
@@ -102,6 +106,7 @@ productAddition-services:
 		productFamily:String
 		image:byte[]
 		price:BigDecimal
+		rating:float
 		specification:String
 		description:String
 		uploaded_on:Timestamp 
@@ -115,7 +120,6 @@ review-services:
          {
 	         productName:String
 	         image:byte[]
-	         rating:float
 	         price:BigDecimal
 	         title:String
 	         reviewDescription:String
@@ -132,7 +136,7 @@ Recommendation Service:
               productName:String
               image:byte[]
               price:BigDecimal
-              rating:String
+              rating:float
          }
 
 
