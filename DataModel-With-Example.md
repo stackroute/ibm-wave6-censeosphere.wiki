@@ -1,9 +1,9 @@
 authentication-service:
 
            {
-               emailId:String
-               password:String
-               role:String
+               emailId:"rainarohith@gmail.com"
+               password:"abcdef1234"
+               role:"reviewer" or "productowner"
            }
 
 
@@ -12,9 +12,9 @@ reviewer-profile-service:
 
 	   reviewer:
 		{
-                      name:String
+                      name:"rohith"
                       reviewer_image:byte[]
-                      credit_points:int
+                      credit_points:30
 		
 	                   reviewsGiven: [
 						   {
@@ -58,7 +58,7 @@ productowner-profile-service:
 
 	productOwner:
 		{
-			name:String
+			name:"venky"
 		        productowner_img:byte[]
 
 	                   productsUploaded [
