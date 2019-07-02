@@ -118,6 +118,7 @@ product-search-services:
 review-services:
 
          {
+	         reviewed_by:"rainarohith@gmail.com"
 	         productName:String
 	         image:byte[]
 	         price:BigDecimal
