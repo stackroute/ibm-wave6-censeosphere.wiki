@@ -123,7 +123,7 @@ review-services:
 	         price:BigDecimal
 	         title:String
 	         reviewDescription:String
-	         updated_on:Timestamp
+	         reviewed_on:Timestamp
          }
 
 
