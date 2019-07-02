@@ -97,7 +97,7 @@ productowner-profile-service:
 
 
 
-productAddition-services:
+product-search-services:
 
         {
 		category:String
