@@ -145,6 +145,7 @@ Recommendation Service:
 NLP Service:
 
      {
+         productName:String
          rating:float
      }
 
