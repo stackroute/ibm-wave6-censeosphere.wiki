@@ -124,24 +124,6 @@ review-services:
 
 
 
-
-productSearch-service:
-
-        {
-		category:String
-		subCategory:String
-		productName:String
-		productFamily:String
-		image:byte[]
-		price:BigDecimal
-		specification:String
-		description:String
-		uploaded_on:Timestamp 
-      
-        }
-	 								
-
-
 Recommendation Service:
 
          {
