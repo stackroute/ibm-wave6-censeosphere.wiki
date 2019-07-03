@@ -122,7 +122,7 @@ review-services:
 	         productName:String
 	         image:byte[]
 	         price:BigDecimal
-	         title:String
+	         review_title:String
 	         reviewDescription:String
 	         reviewed_on:Timestamp
          }
