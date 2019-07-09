@@ -112,21 +112,21 @@ product-search-services:
 		uploaded_on:Timestamp 
 
                           review-services: [
-                                {
-	                            reviewed_by:String
-	                            reviewer_image:byte[]
-	                            review_title:String
-	                            reviewDescription:String
-	                            reviewed_on:Timestamp
-                                },
+                                                  {
+	                                              reviewed_by:String
+	                                              reviewer_image:byte[]
+	                                              review_title:String
+	                                              reviewDescription:String
+	                                              reviewed_on:Timestamp
+                                                  },
 
-                                {
-	                            reviewed_by:String
-	                            reviewer_image:byte[]
-	                            review_title:String
-	                            reviewDescription:String
-	                            reviewed_on:Timestamp
-                                }
+                                                  {
+	                                              reviewed_by:String
+	                                              reviewer_image:byte[]
+	                                              review_title:String
+	                                              reviewDescription:String
+	                                              reviewed_on:Timestamp
+                                                  }
                                            ]    
       
         }
